@@ -6,7 +6,7 @@ By Seakleng Ren
 
 ## 📊 Project Overview
 
-This analysis was conducted for **Melbourne Retail Sales**, a multi‑channel retailer operating across 20 Melbourne suburbs since 2024. The project examines sales and profit trends across locations, customer tiers, and months to support Sales Manager get with actionable insights.
+This analysis was conducted for **Melbourne Retail Sales**, a multi‑channel retailer operating across 20 Melbourne suburbs since 2024. The project examines sales and profit trends across locations, customer tiers, and months to provide Sales Manager with actionable insights.
 
 ## 🏢 Role and Context
 
